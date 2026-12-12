@@ -32,6 +32,4 @@ SpeciesMap opens directly into a full-screen Leaflet map, initially centered on 
 - `data/speciesmap.sqlite` — created on first server run
 
 
-## Before publishing
 
-Deploy the Node backend and frontend behind HTTPS, configure a strong secret through the hosting provider's environment settings, add authentication and role-based reviewer accounts, configure backups and abuse controls, and review each data provider's API and attribution policies. A small free hosting tier may be sufficient for a demo, but always check its current limits and sleep/storage policies.
