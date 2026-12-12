@@ -1,4 +1,4 @@
-# SpeciesMap 2.0 — map-first biodiversity explorer
+# SpeciesMap — map-first biodiversity explorer
 
 SpeciesMap opens directly into a full-screen Leaflet map, initially centered on Kerala, India. Pan and zoom anywhere to explore reviewer-approved community sightings stored in the SpeciesMap backend.
 
