@@ -18,7 +18,6 @@ SpeciesMap opens directly into a full-screen Leaflet map, initially centered on 
 - This is an occurrence explorer, not live animal tracking or a complete species distribution map.
 - Community submissions are not scientifically verified merely because a moderator approves them. Approval means a human reviewer has checked the submission against the project's review criteria.
 - Reviewers should reject unclear reports and avoid publishing precise locations of threatened, rare or sensitive species. The current backend rounds all community coordinates to three decimal places, but a production system should add species-specific location masking, abuse prevention, image moderation, audit logs, and stronger reviewer authentication.
-- The demo reviewer authentication uses a shared `ADMIN_TOKEN`. It is suitable for local testing, not a public multi-reviewer deployment. Use proper accounts/roles, HTTPS, rate limiting, backups and a managed database before launch.
 - Species profiles summarize approved community reports only. Scientific taxonomy is not independently verified in this version.
 
 
