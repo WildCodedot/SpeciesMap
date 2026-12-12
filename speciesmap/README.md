@@ -28,8 +28,7 @@ SpeciesMap opens directly into a full-screen Leaflet map, initially centered on 
 - `js/app.js` — map, community data loading, filters, drawer and submission client
 - `species.html`, `js/species.js` — species profile page
 - `admin.html`, `js/admin.js` — reviewer interface
-- `server.js` — dependency-free Node.js API, SQLite storage, validation, approved-only public endpoints and moderation endpoints
-- `data/speciesmap.sqlite` — created on first server run
+
 
 
 
