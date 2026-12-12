@@ -21,13 +21,6 @@ SpeciesMap opens directly into a full-screen Leaflet map, initially centered on 
 - The demo reviewer authentication uses a shared `ADMIN_TOKEN`. It is suitable for local testing, not a public multi-reviewer deployment. Use proper accounts/roles, HTTPS, rate limiting, backups and a managed database before launch.
 - Species profiles summarize approved community reports only. Scientific taxonomy is not independently verified in this version.
 
-## Main files
-
-- `index.html` — map-first interface, community observation drawer and submission form
-- `css/style.css` — map and responsive interface styling
-- `js/app.js` — map, community data loading, filters, drawer and submission client
-- `species.html`, `js/species.js` — species profile page
-- `admin.html`, `js/admin.js` — reviewer interface
 
 
 
