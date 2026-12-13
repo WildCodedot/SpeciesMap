@@ -4,7 +4,7 @@
 SpeciesMap opens directly into a full-screen Leaflet map, initially centered on Kerala, India. Pan and zoom anywhere to explore reviewer-approved community sightings.
 Features
 
-* upload your given data photos. 
+* upload your given suitable photos. 
 * a proper name of biodiversity and your nickname should be added. 
 * choose peace and spread positivity.
 
