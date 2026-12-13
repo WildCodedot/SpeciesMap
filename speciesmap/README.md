@@ -1,16 +1,13 @@
 # SpeciesMap — map-first biodiversity explorer
 
-SpeciesMap opens directly into a full-screen Leaflet map, initially centered on Kerala, India. Pan and zoom anywhere to explore reviewer-approved community sightings stored in the SpeciesMap backend.
+SpeciesMap opens directly into a full-screen Leaflet map, initially centered on Kerala, India. Pan and zoom anywhere to explore reviewer-approved community sightings.
 
 ## Features
 
-- **Observation details drawer:** click any marker to inspect community review status, species name, date, approximate coordinates, report ID and available photo.
-- **Species profile pages:** each marker links to `species.html`, which displays a community-based species summary from the SpeciesMap backend.
-- **Source toggles:** reviewed community sightings are the only observation source displayed.
-- **Reviewed community reports:** visitors submit a species, description, date, life group, coordinates and optional photo URL. Every report starts as `pending`; only approved reports appear on the public map.
-- **Reviewer page:** `/admin.html` lists submissions and allows approval or rejection using a server-side token.
-- **Privacy-minded map display:** community coordinates are rounded to three decimal places in the public API response. Exact submitted coordinates remain available only to reviewers.
-- Existing map filters for broad life group and observation period, search, location centering and Kerala-first map view.
+upload your given data photos. 
+a proper name of biodiversity and your nickname should be added.
+choose peace and spread positivity.
+
 
 
 ## Important review and safety notes
